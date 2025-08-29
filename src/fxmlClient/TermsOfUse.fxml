@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/8.0.202" xmlns:fx="http://javafx.com/fxml/1" fitToWidth="true">
+    <content>
+        <VBox spacing="24" style="-fx-padding: 32;">
+            <Label text="QUY CHẾ HOẠT ĐỘNG" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+            <Label text="QUY CHẾ HOẠT ĐỘNG CỦA NỀN TẢNG ĐẶT SÂN TRỰC TUYẾN WWW.DatsanOnline.COM" wrapText="true" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <TextFlow>
+                <Text text="DatsanBongDa là nền tảng đặt sân trực tuyến phục vụ thương nhân, tổ chức, cá nhân có nhu cầu tạo gian hàng trực tuyến để giới thiệu và đăng tin cho thuê sân tập, cơ sở thể dục của mình.\n\nDatsanOnline được xây dựng nhằm hỗ trợ tối đa cho khách hàng muốn tìm hiểu thông tin trực tuyến về sân luyện tập, thi đấu thể dục thể thao khác nhau hoặc có nhu cầu đặt thuê sân trực tuyến."/>
+            </TextFlow>
+            <Label text="I. Nguyên tắc chung" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <TextFlow>
+                <Text text="Nền tảng đặt sân trực tuyến DatsanOnline do Công ty Cổ phần Phần mềm Vitex Việt Nam thực hiện hoạt động và vận hành. Thành viên trên Nền tảng đặt sân trực tuyến là các thương nhân, tổ chức, cá nhân có hoạt động thương mại hợp pháp được DatsanOnline chính thức công nhận và được phép sử dụng dịch vụ do Nền tảng đặt sân trực tuyến DatsanOnline và các bên liên quan cung cấp.\n\nNguyên tắc này áp dụng cho các thành viên đăng ký sử dụng, tạo lập gian hàng giới thiệu, buôn bán sản phẩm/ dịch vụ hoặc khuyến mại sản phẩm/ dịch vụ được thực hiện trên Nền tảng đặt sân trực tuyến DatsanOnline.\n\nThương nhân, tổ chức, cá nhân tham gia giao dịch tại Nền tảng đặt sân trực tuyến DatsanOnline tự do thỏa thuận trên cơ sở tôn trọng quyền và lợi ích hợp pháp của các bên tham gia hoạt động cho thuê sản phẩm/ dịch vụ thông qua hợp đồng, không trái với quy định của pháp luật.\n\nSản phẩm/ dịch vụ tham gia giao dịch trên Nền tảng đặt sân trực tuyến DatsanOnline phải đáp ứng đầy đủ các quy định của pháp luật có liên quan, không thuộc các trường hợp cấm kinh doanh, cấm quảng cáo theo quy định của pháp luật.\n\nHoạt động cho thuê dịch vụ qua Nền tảng đặt sân trực tuyến DatsanOnline phải được thực hiện công khai, minh bạch, đảm bảo quyền lợi của người tiêu dùng.\n\nTất cả các nội dung trong Quy định này phải tuân thủ theo hệ thống pháp luật hiện hành của Việt Nam. Thành viên khi tham gia vào Nền tảng đặt sân trực tuyến DatsanOnline phải tự tìm hiểu trách nhiệm pháp lý của mình đối với luật pháp hiện hành của Việt Nam và cam kết thực hiện đúng những nội dung trong Quy chế của Nền tảng đặt sân trực tuyến DatsanOnline"/>
+            </TextFlow>
+            <!-- Tiếp tục thêm các mục lớn (Label) và nội dung (TextFlow) tương tự như trên cho II, III, IV,... -->
+            <!-- Để tránh file quá dài, bạn có thể copy-paste từng mục lớn và nội dung vào đây -->
+            <!-- Nếu muốn đầy đủ, hãy lặp lại cấu trúc: Label (mục lớn), TextFlow (nội dung) -->
+        </VBox>
+    </content>
+</ScrollPane>
+
